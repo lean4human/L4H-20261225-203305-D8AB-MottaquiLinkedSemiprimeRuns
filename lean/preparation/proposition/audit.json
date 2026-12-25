@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The model includes prime squares and excludes zero and one.",
+      "clause": "semiprime",
+      "conclusion": "This interprets the square and adjacent terms consistently across the two runs.",
+      "definitions": "The definition allows equal prime factors in the product and uses no upper bound.",
+      "dependencies": "The standard companion sequence confirms the interpretation at repeated factors.",
+      "hypotheses": "Every checked integer must have an exact product with both factors prime.",
+      "nonvacuity": "The known first linked pair supplies a nonempty instance of this definition.",
+      "quantifiers": "Two natural primes are existentially quantified for every semiprime assertion.",
+      "scope_and_credit": "The source credits the existing consecutive run convention and uses its standard semiprimes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A mere prime square without its two neighbors cannot witness the conjunction.",
+      "clause": "triple",
+      "conclusion": "Each hypothetical witness therefore supplies both full runs.",
+      "definitions": "The triple predicate is explicitly the ordered conjunction of three semiprime checks.",
+      "dependencies": "The formula depends on the natural product definition and the fixed successor relation.",
+      "hypotheses": "The same predicate is used at the original start as at its successor.",
+      "nonvacuity": "The known first example shows that the six tests can hold together.",
+      "quantifiers": "At each of the two starts the square and both immediate successors are tested.",
+      "scope_and_credit": "The selected edition quotes Seidov's three-consecutive-semiprime convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The natural argument bound is strict and the known examples admit positive witness starts.",
+      "clause": "prime",
+      "conclusion": "The infinitely many objects are actual starting primes and not merely pairs of unrestricted integers.",
+      "definitions": "The linked predicate explicitly conjoins primality with the two run tests.",
+      "dependencies": "The explicit primality test agrees with the prime-square implication of the triple premise.",
+      "hypotheses": "The primality of each original start is required with no exception near the bound.",
+      "nonvacuity": "The first example directly proves the start-prime condition is feasible.",
+      "quantifiers": "The original start is quantified as a natural number above each proposed bound.",
+      "scope_and_credit": "The original sequence title defines entries as the primes satisfying the link.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Successor zero is impossible because the right-hand side is positive.",
+      "clause": "pair",
+      "conclusion": "The second run must begin at this unique successor.",
+      "definitions": "The exact equation fixes the successor as one third of square plus two.",
+      "dependencies": "Equality over natural numbers is equivalent to the stated quotient when the integer exists.",
+      "hypotheses": "No upper bound constrains the successor and the equation does not allow rounded division.",
+      "nonvacuity": "The first example yields the printed positive integer successor exactly.",
+      "quantifiers": "Each possible original prime has an existentially quantified natural successor.",
+      "scope_and_credit": "The first comment and name jointly fix the intended link.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Finite failure of a third extension does not rule out success for a linked pair.",
+      "clause": "runs",
+      "conclusion": "This is the joint condition whose start is meant to occur infinitely often.",
+      "definitions": "The shared run predicate demands consecutive semiprimes starting at the square of each base.",
+      "dependencies": "The first two runs are the full prerequisites in the source name and first comment.",
+      "hypotheses": "No further successive link is required and neither run is restricted to the finite table.",
+      "nonvacuity": "The finite table supplies 3339 distinct witnesses without settling arbitrary thresholds.",
+      "quantifiers": "Every potential witness has a run at the prime and a run at its successor.",
+      "scope_and_credit": "The primary infinitude assertion is about linked pairs, independently of the three-run examples.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A large finite list satisfies bounded instances but cannot establish the universal quantifier.",
+      "clause": "infinite",
+      "conclusion": "The result would establish arbitrarily large linked starting primes unconditionally.",
+      "definitions": "Unboundedness of linked starts is equivalent to their being infinite in the natural numbers.",
+      "dependencies": "The external reductions have a separate hypothesis or an unresolved tail.",
+      "hypotheses": "No form of Schinzel's hypothesis is assumed in the frozen proposition.",
+      "nonvacuity": "Known small and large starts establish nonvacuity without proving arbitrary large existence.",
+      "quantifiers": "The target ranges over every natural bound and requires one strictly greater start.",
+      "scope_and_credit": "The source poses the unconditional conjecture in the first sentence and names the conditional route separately.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "732fcd01ac22f65ed8ce2c3b0113d92f92cbf0fca4edb7de82057200fc21aee4",
+  "repository": "lean4human/L4H-20261225-203305-D8AB-MottaquiLinkedSemiprimeRuns",
+  "reviewer_operation": "site-review-LyjYsorSCQUjeebt1rRHp3ME4Mn4p37j9K-dPZJtK7c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target requires a linked starting prime above each natural bound. Both complete runs and the exact successor are retained. The paper's unconditional infinitude conjecture has no assumption on simultaneous prime values; the Hypothesis H implication is accounted for by its separate inventory row and the checked external proof.",
+  "source_digest": "fe75ad1cb03547f855635221113253f8c8d75b1ee40fb549cc372bf50ed3ff95",
+  "target_id": "proposition"
+}

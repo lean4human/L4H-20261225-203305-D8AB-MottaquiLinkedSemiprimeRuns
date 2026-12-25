@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "semiprimes",
+      "id": "semiprime",
+      "lean_fragment": "p.Prime ∧ q.Prime ∧ n = p * q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "r^2, r^2+1, r^2+2",
+      "id": "triple",
+      "lean_fragment": "mkSemiprime (r ^ 2) ∧ mkSemiprime (r ^ 2 + 1) ∧ mkSemiprime (r ^ 2 + 2)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Primes r",
+      "id": "prime",
+      "lean_fragment": "r.Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "s = (r^2+2)/3",
+      "id": "pair",
+      "lean_fragment": "3 * s = r ^ 2 + 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "both terms of A179502",
+      "id": "runs",
+      "lean_fragment": "mkRun r ∧ ∃ s : ℕ, 3 * s = r ^ 2 + 2 ∧ mkRun s",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Conjecture: this sequence is infinite.",
+      "id": "infinite",
+      "lean_fragment": "∀ B : ℕ, ∃ r : ℕ, B < r ∧ mkLink r",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-acc9720420ba2f0e0130b8b672c05f18b8212647",
+  "reading": {
+    "en": {
+      "contribution": "The open claim requires the two runs to occur together. The known conditional reduction leaves the simultaneous prime values hypothesis open.",
+      "credit": "Mottaqui Karim posed the question using Zak Seidov’s sequence. sturdy4days recorded the statement. gblacher2 and SantaDemolisher gave two reductions. YevhenDiachenko0 and absane checked a bounded case. lennyRug proved the irreducibility results used in the second reduction.",
+      "motivation": "Can two runs connected through the last term occur for arbitrarily large starting primes?",
+      "statement": "A semiprime is a product of two primes, which may coincide. For a positive integer $r$, let $R(r)$ mean that $r^2$, $r^2+1$ and $r^2+2$ are all semiprimes. Call $r$ a starting prime if it is prime, $R(r)$ holds and there is a positive integer $s$ with $3s=r^2+2$ and $R(s)$. Call $s$ its successor.\n\nAre there infinitely many starting primes?",
+      "title": "Are there infinitely many linked triples of consecutive semiprimes?"
+    },
+    "zh": {
+      "contribution": "开放问题要求两组同时出现。已知归约仍需同时取素数值的假设。",
+      "credit": "Mottaqui Karim 根据 Zak Seidov 的数列提出猜想。sturdy4days 登记命题，gblacher2 和 SantaDemolisher 分别给出归约，YevhenDiachenko0 与 absane 核验有界情形。lennyRug 证明了第二条归约所用的不可约性结论。",
+      "motivation": "从末项连接起来的两组三元组，能否在任意大的起始素数处出现？",
+      "statement": "半素数指两个素数的乘积，允许两个素数相同。对正整数 $r$，记 $R(r)$ 表示 $r^2$、$r^2+1$、$r^2+2$ 都是半素数。 若 $r$ 是素数，$R(r)$ 成立，并且存在正整数 $s$ 满足 $3s=r^2+2$ 和 $R(s)$，就称 $r$ 为起始素数，称 $s$ 为它的后继。\n\n这样的起始素数是否有无穷多个？",
+      "title": "相连的连续半素数三元组是否有无穷多对"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-203305-D8AB-MottaquiLinkedSemiprimeRuns",
+  "review_scope": {
+    "boundary_cases": "A finite table cannot replace the quantification over all bounds.",
+    "correspondence": {
+      "conclusion": "A starting prime exceeds the given bound.",
+      "correspondence": "An infinite subset of the natural numbers is unbounded and conversely. The bound is strict. The successor is determined by the linking equation.",
+      "definitions": "The two existential prime factors may coincide. The three tests apply at the square and its two immediate successors. The run condition excludes zero and one because their squares are not semiprimes. The linking equation makes the successor integral and unique. Its square being a semiprime forces the successor itself to be prime.",
+      "hypotheses": "An arbitrary natural bound.",
+      "reviewer": "site-review-LyjYsorSCQUjeebt1rRHp3ME4Mn4p37j9K-dPZJtK7c",
+      "scope": "A finite table cannot replace the quantification over all bounds.",
+      "source_statement": "A semiprime is a product of two primes, which may coincide. For a positive integer $r$, let $R(r)$ mean that $r^2$, $r^2+1$ and $r^2+2$ are all semiprimes. Call $r$ a starting prime if it is prime, $R(r)$ holds and there is a positive integer $s$ with $3s=r^2+2$ and $R(s)$. Call $s$ its successor.\n\nAre there infinitely many starting primes?"
+    },
+    "dependencies": "Natural numbers, divisibility, primality, powers, finite lists and the cardinality of a bounded set.",
+    "domains": "The two existential prime factors may coincide. The three tests apply at the square and its two immediate successors. The run condition excludes zero and one because their squares are not semiprimes. The linking equation makes the successor integral and unique. Its square being a semiprime forces the successor itself to be prime.",
+    "nonvacuity": "The example at four thousand and twenty one shows what one pair means.",
+    "preparer": "site-publication-acc9720420ba2f0e0130b8b672c05f18b8212647",
+    "reviewer": "site-review-LyjYsorSCQUjeebt1rRHp3ME4Mn4p37j9K-dPZJtK7c",
+    "source_sha256": "fe75ad1cb03547f855635221113253f8c8d75b1ee40fb549cc372bf50ed3ff95",
+    "target_digest": "342aaacc9c9dddac323bf94d0a9252aa1f4275d8e37cae9512b39fc9635b67e9"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Mottaqui Karim"
+    ],
+    "locator": "Mottaqui Karim, OEIS A398403, revision twelve, lines five and six, the two linked runs, and line eleven, first sentence, the infinitude conjecture.",
+    "path": "README.md",
+    "prior_credit": "Mottaqui Karim posed the question using Zak Seidov’s sequence. sturdy4days recorded the statement. gblacher2 and SantaDemolisher gave two reductions. YevhenDiachenko0 and absane checked a bounded case. lennyRug proved the irreducibility results used in the second reduction.",
+    "revision": "acc9720420ba2f0e0130b8b672c05f18b8212647",
+    "sha256": "fe75ad1cb03547f855635221113253f8c8d75b1ee40fb549cc372bf50ed3ff95"
+  },
+  "source_digest": "fe75ad1cb03547f855635221113253f8c8d75b1ee40fb549cc372bf50ed3ff95",
+  "sources": {
+    "README.md": {
+      "sha256": "fe75ad1cb03547f855635221113253f8c8d75b1ee40fb549cc372bf50ed3ff95"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.SetTheory.Cardinal.Finite\n\ndef mkSemiprime (n : ℕ) : Prop :=\n  ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ n = p * q\n\ndef mkRun (r : ℕ) : Prop :=\n  mkSemiprime (r ^ 2) ∧ mkSemiprime (r ^ 2 + 1) ∧ mkSemiprime (r ^ 2 + 2)\n\ndef mkLink (r : ℕ) : Prop :=\n  r.Prime ∧ mkRun r ∧ ∃ s : ℕ, 3 * s = r ^ 2 + 2 ∧ mkRun s\n\ndef wishpool_target_prop : Prop :=\n  ∀ B : ℕ, ∃ r : ℕ, B < r ∧ mkLink r\n",
+    "state": "preparing",
+    "target_digest": "342aaacc9c9dddac323bf94d0a9252aa1f4275d8e37cae9512b39fc9635b67e9"
+  },
+  "target_id": "proposition"
+}
