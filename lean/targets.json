@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "342aaacc9c9dddac323bf94d0a9252aa1f4275d8e37cae9512b39fc9635b67e9",
-      "source": {
-        "revision": "acc9720420ba2f0e0130b8b672c05f18b8212647",
-        "path": "README.md",
-        "sha256": "fe75ad1cb03547f855635221113253f8c8d75b1ee40fb549cc372bf50ed3ff95",
-        "authors": [
-          "Mottaqui Karim"
-        ],
-        "locator": "Mottaqui Karim, OEIS A398403, revision twelve, lines five and six, the two linked runs, and line eleven, first sentence, the infinitude conjecture.",
-        "prior_credit": "Mottaqui Karim posed the question using Zak Seidov’s sequence. sturdy4days recorded the statement. gblacher2 and SantaDemolisher gave two reductions. YevhenDiachenko0 and absane checked a bounded case. lennyRug proved the irreducibility results used in the second reduction."
-      },
       "reading": {
         "en": {
           "statement": "A semiprime is a product of two primes, which may coincide. For a positive integer $r$, let $R(r)$ mean that $r^2$, $r^2+1$ and $r^2+2$ are all semiprimes. Call $r$ a starting prime if it is prime, $R(r)$ holds and there is a positive integer $s$ with $3s=r^2+2$ and $R(s)$. Call $s$ its successor.\n\nAre there infinitely many starting primes?",
@@ -35,7 +23,43 @@
           "title": "相连的连续半素数三元组是否有无穷多对",
           "value": "开放问题要求两组同时出现。已知归约仍需同时取素数值的假设。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A finite table cannot replace the quantification over all bounds.",
+        "correspondence": {
+          "conclusion": "A starting prime exceeds the given bound.",
+          "correspondence": "An infinite subset of the natural numbers is unbounded and conversely. The bound is strict. The successor is determined by the linking equation.",
+          "definitions": "The two existential prime factors may coincide. The three tests apply at the square and its two immediate successors. The run condition excludes zero and one because their squares are not semiprimes. The linking equation makes the successor integral and unique. Its square being a semiprime forces the successor itself to be prime.",
+          "hypotheses": "An arbitrary natural bound.",
+          "reviewer": "site-review-LyjYsorSCQUjeebt1rRHp3ME4Mn4p37j9K-dPZJtK7c",
+          "scope": "A finite table cannot replace the quantification over all bounds.",
+          "source_statement": "A semiprime is a product of two primes, which may coincide. For a positive integer $r$, let $R(r)$ mean that $r^2$, $r^2+1$ and $r^2+2$ are all semiprimes. Call $r$ a starting prime if it is prime, $R(r)$ holds and there is a positive integer $s$ with $3s=r^2+2$ and $R(s)$. Call $s$ its successor.\n\nAre there infinitely many starting primes?"
+        },
+        "dependencies": "Natural numbers, divisibility, primality, powers, finite lists and the cardinality of a bounded set.",
+        "domains": "The two existential prime factors may coincide. The three tests apply at the square and its two immediate successors. The run condition excludes zero and one because their squares are not semiprimes. The linking equation makes the successor integral and unique. Its square being a semiprime forces the successor itself to be prime.",
+        "evidence": {
+          "audit_sha256": "c54cdc9798761e608da69fd5af94fffeea16dc185dd981f0910c9ce5ec244ac9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "732fcd01ac22f65ed8ce2c3b0113d92f92cbf0fca4edb7de82057200fc21aee4"
+        },
+        "nonvacuity": "The example at four thousand and twenty one shows what one pair means.",
+        "preparer": "site-publication-acc9720420ba2f0e0130b8b672c05f18b8212647",
+        "reviewer": "site-review-LyjYsorSCQUjeebt1rRHp3ME4Mn4p37j9K-dPZJtK7c",
+        "source_sha256": "fe75ad1cb03547f855635221113253f8c8d75b1ee40fb549cc372bf50ed3ff95",
+        "target_digest": "342aaacc9c9dddac323bf94d0a9252aa1f4275d8e37cae9512b39fc9635b67e9"
+      },
+      "source": {
+        "authors": [
+          "Mottaqui Karim"
+        ],
+        "locator": "Mottaqui Karim, OEIS A398403, revision twelve, lines five and six, the two linked runs, and line eleven, first sentence, the infinitude conjecture.",
+        "path": "README.md",
+        "prior_credit": "Mottaqui Karim posed the question using Zak Seidov’s sequence. sturdy4days recorded the statement. gblacher2 and SantaDemolisher gave two reductions. YevhenDiachenko0 and absane checked a bounded case. lennyRug proved the irreducibility results used in the second reduction.",
+        "revision": "acc9720420ba2f0e0130b8b672c05f18b8212647",
+        "sha256": "fe75ad1cb03547f855635221113253f8c8d75b1ee40fb549cc372bf50ed3ff95"
+      },
+      "state": "ready",
+      "target_digest": "342aaacc9c9dddac323bf94d0a9252aa1f4275d8e37cae9512b39fc9635b67e9"
     }
   }
 }
